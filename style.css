@@ -1,0 +1,44 @@
+#layout {
+  background-color: rgb(245, 251, 246);
+  width: 900px;
+  padding-left: 24px;
+  padding-right:24px;
+  line-height:2;
+  border: 2px dotted black;
+  margin: auto
+}
+
+h1 {
+  color: rgb(17, 94, 39);
+  font-size: 42px;
+  margin-bottom: 16px
+}
+
+h2 {
+  color: rgb(17, 94, 39);
+  font-size: 28px;
+  margin-top: 24px;
+  margin-bottom: 8px
+}
+
+h3 {
+  color: rgb(201, 164, 0)
+}
+
+p {
+  color: rgb(24, 33, 37);
+  font-size: 16px;
+  line-height: 1.7;
+  width: 70ch;
+  margin-bottom:16px
+}
+
+.images {
+  width:200px;
+  border: 8px ridge gray
+}
+
+.center-img {
+  display:block;
+  margin: 16px auto
+}
